@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://emeraldestates56-maker.github.io/Sky-Holidays/sitemap.xml
